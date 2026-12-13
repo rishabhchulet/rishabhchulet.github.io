@@ -27,7 +27,7 @@
       text: 'We built Returns Portal so Wix stores can handle exchanges in one place. Follow a shopper swapping a medium shirt for a large, from the first request to the store’s review.',
       market: 'Wix App Market',
       url: 'https://www.wix.com/app-market/creet-returns-portal',
-      page: '../returns-portal/',
+      page: 'https://creet.in/returns-portal/',
       screens: [
         ['Shopper', 'assets/shopper.png', 'The shopper looks up the order by email and order number, selects the shirt and chooses a new size.'],
         ['Store owner', 'assets/exchange.png', 'Staff can check the old and new prices side by side. This sample exchange has no balance to collect or refund.']
@@ -37,7 +37,7 @@
       text: 'When a shopper selects a parcel locker, the person packing the order needs that exact location. Our Wix app saves the pickup point with the order and connects the shipping dashboard to Packeta.',
       market: 'Wix App Market',
       url: 'https://www.wix.com/app-market/creet-pickup-points-for-packeta',
-      page: '../pickup-points-for-packeta/',
+      page: 'https://creet.in/pickup-points-for-packeta/',
       screens: [
         ['Checkout', 'assets/checkout.png', 'The app looks up pickup points near the delivery address and shows the available locations and prices at checkout.'],
         ['Shipping', 'assets/packets.png', 'With an approved Packeta account, the merchant can check the order data, create a packet and print its label from the dashboard.']
@@ -47,7 +47,7 @@
       text: 'We built a Google Sheets add-on that compares GSTR-2B with a purchase register. It flags invoice differences and drafts supplier follow-ups for the accountant to review.',
       market: 'Google Workspace Marketplace',
       url: 'https://workspace.google.com/marketplace/app/gstr2b_reconciler/1005859264831',
-      page: '../gstr2b/',
+      page: 'https://creet.in/gstr2b/',
       screens: [
         ['Results', '../gstr2b/img/shot-2-result-panel.png', 'The sample run shows 12 matches and 5 mismatches. The sidebar also shows which invoices appear in just one file.'],
         ['Follow-ups', '../gstr2b/img/shot-5-follow-ups.png', 'The accountant gets a draft message for each supplier and can check the invoice details before sending.']
@@ -55,29 +55,53 @@
     }
   };
   const cards = all('.project');
-  const hero = $('.feature-link');
-  const heroName = $('.feature-name');
-  const firstArt = $('.palma');
-  const featureOrder = ['palma', 'returns', 'pickup', 'reconcile'].map(id =>
-    cards.find(card => card.hash === '#project-' + id));
-  let slide = 0;
-  function move(by) {
-    slide = (slide + by + featureOrder.length) % featureOrder.length;
-    const card = featureOrder[slide];
-    const art = slide ? $('.art', card).cloneNode(true) : firstArt;
-    all('img', art).forEach(img => { img.loading = 'eager'; });
-    hero.replaceChildren(art);
-    hero.href = heroName.href = card.hash;
-    hero.setAttribute('aria-label', 'Open ' + card.dataset.name + ' project');
-    $('b', heroName).textContent = card.dataset.name;
-    $('span', heroName).textContent = card.dataset.kind;
-    $('.count').textContent = '0' + (slide + 1) + ' / 04';
+  // One project, three parts. All sample replies are written locally for this concept.
+  const tabs=all('.file-tabs button');
+  const sheets=all('.sleeve [role="tabpanel"]');
+  function openSheet(n) {
+    $('.binder').dataset.tab=n;
+    tabs.forEach((button,i)=>{
+      button.setAttribute('aria-selected',String(i===n));
+      button.tabIndex=i===n?0:-1;
+      sheets[i].hidden=n!==i;
+    });
   }
-  all('[data-move]').forEach(b => b.addEventListener('click', () => move(Number(b.dataset.move))));
-  $('.feature').addEventListener('keydown', e => {
-    if (e.key === 'ArrowRight') move(1);
-    if (e.key === 'ArrowLeft') move(-1);
+  tabs.forEach((tab,i)=>{
+    tab.addEventListener('click',()=>openSheet(i));
+    tab.addEventListener('keydown',e=>{
+      const target={ArrowLeft:(i+2)%3,ArrowRight:(i+1)%3,Home:0,End:2}[e.key];
+      if(target==null) return;
+      e.preventDefault();
+      openSheet(target);tabs[target].focus({preventScroll:true});
+    });
   });
+  const enquiries=[
+    [$('#question').textContent,$('#answer').textContent],
+    ['“There are three of us. Is the Garden Suite big enough?”','The Garden Suite sleeps two. If you share your dates, we can check which rooms would suit a group of three.'],
+    ['“Can you arrange a car from the airport on Friday?”','Which airport are you flying into, and when do you land? We’ll check availability and share a fare before you book.']
+  ];
+  const examples=all('.example-switch button');
+  examples.forEach((btn,i)=>btn.addEventListener('click',()=>{
+    examples.forEach((el,j)=>el.setAttribute('aria-pressed',String(i===j)));
+    $('#question').textContent=enquiries[i][0];
+    $('#answer').textContent=enquiries[i][1];
+  }));
+  function reflectHash(){
+    const n=['#website','#ai-setup','#marketing'].indexOf(location.hash);
+    if(n<0) return;
+    openSheet(n);
+    tabs[n].focus({preventScroll:true});
+    $('#palma').scrollIntoView({block:'center'});
+  }
+  all('a[data-sheet]').forEach(a=>a.addEventListener('click',event=>{
+    if(event.metaKey||event.ctrlKey||event.shiftKey||event.altKey) return;
+    event.preventDefault();
+    history.pushState(null,'',a.hash);
+    reflectHash();
+  }));
+  window.addEventListener('hashchange',reflectHash);
+  reflectHash();
+
 
   const project = $('#project');
   const zoom = $('#zoom');
