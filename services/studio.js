@@ -24,7 +24,7 @@
   // A project can be opened from the feature, the portfolio, or a shared link.
   const cases = {
     returns: {
-      text: 'I built a returns form for Wix stores and a dashboard for staff. Follow a shopper exchanging a medium shirt for a large, from the first request to the store’s review.',
+      text: 'We built Returns Portal so Wix stores can handle exchanges in one place. Follow a shopper swapping a medium shirt for a large, from the first request to the store’s review.',
       market: 'Wix App Market',
       url: 'https://www.wix.com/app-market/creet-returns-portal',
       page: '../returns-portal/',
@@ -34,7 +34,7 @@
       ]
     },
     pickup: {
-      text: 'When a shopper selects a parcel locker, the person packing the order needs that exact location. I built a Wix app that saves the choice with the order and connects the shipping dashboard to Packeta.',
+      text: 'When a shopper selects a parcel locker, the person packing the order needs that exact location. Our Wix app saves the pickup point with the order and connects the shipping dashboard to Packeta.',
       market: 'Wix App Market',
       url: 'https://www.wix.com/app-market/creet-pickup-points-for-packeta',
       page: '../pickup-points-for-packeta/',
@@ -44,7 +44,7 @@
       ]
     },
     reconcile: {
-      text: 'An accountant has a GST report and a purchase register. I built a Google Sheets add-on that compares both lists, explains the differences and prepares supplier follow-ups for review.',
+      text: 'We built a Google Sheets add-on that compares GSTR-2B with a purchase register. It flags invoice differences and drafts supplier follow-ups for the accountant to review.',
       market: 'Google Workspace Marketplace',
       url: 'https://workspace.google.com/marketplace/app/gstr2b_reconciler/1005859264831',
       page: '../gstr2b/',
@@ -218,7 +218,7 @@
   const notice = $('#brief-note');
   const brief = $('#brief');
   const subject = () => 'Creet enquiry – ' + $('#topic').value;
-  const body = () => 'Hi Rishabh,\n\n' + message.value.trim();
+  const body = () => 'Hello Creet,\n\n' + message.value.trim();
   function validate() {
     message.setCustomValidity(message.value.trim() ? '' : 'Please describe your project.');
     return brief.reportValidity();
