@@ -21,7 +21,11 @@ $('menu').onclick=()=>menu(!$('nav').classList.contains('open'));
 $('nav').onclick=()=>menu(false);
 document.addEventListener('keydown',e=>{if(e.key==='Escape')menu(false)});
 function clearHash(){if(linkKeys.includes(location.hash.slice(1)))history.replaceState(null,'',location.pathname);}
-function closeModal(){if(modal.open)modal.close();$('modalBody').replaceChildren();clearHash();}
+function closeModal(){
+  if($('login')){request?.abort();request=null}
+  if(modal.open)modal.close();
+  $('modalBody').replaceChildren();clearHash();
+}
 modal.querySelector('.close').onclick=closeModal;
 modal.addEventListener('cancel',e=>{e.preventDefault();closeModal()});
 modal.addEventListener('click',e=>{if(e.target===modal){const r=modal.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)closeModal()}});
@@ -128,7 +132,7 @@ function show(d,preview){
   $('dashboard').innerHTML=(preview?'<div class="notice"><b>Sample dashboard</b> · These are made-up records. <a class="under" href="#join">How to join</a></div>':'')+
     '<div class="row"><div><p class="eyebrow"><svg><use href="#marks"/></svg>'+safe(d.id)+'</p><h1>Your <em>referrals</em></h1></div><div class="controls">'+
     (preview?'<button class="under" id="back">Back to partners</button>':'<button class="under" id="refresh">Refresh</button>'+(d.active?'<button class="btn" id="new">Introduce a business ↗</button>':''))+'</div></div>'+
-    '<p id="update" role="status">Updated by Creet · '+date(d.today)+' IST · Terms '+safe(d.terms)+'</p>'+
+    '<p id="update" role="status">Statement as of '+date(d.today)+' IST · Terms '+safe(d.terms)+'</p>'+
     (!d.active?'<p>New introductions have ended. Existing referrals and payments remain visible.</p>':'')+
     '<div class="stats">'+stat('Still due to you',t.pending,t.next?'Next due '+date(t.next):'No outstanding payment')+stat('Commission earned',t.earned,'On '+money(t.received)+' in eligible fees')+stat('Paid to you',t.paid,'Completed transfers')+'</div>'+
     (t.overdue?'<p class="error">'+money(t.overdue)+' is past due. Email us with the receipt ID.</p>':'')+
