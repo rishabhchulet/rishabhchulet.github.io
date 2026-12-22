@@ -49,6 +49,7 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
 html { -webkit-text-size-adjust: 100%; scroll-padding-top: 1.5rem; }
 body {
   margin: 0;
@@ -96,6 +97,7 @@ a:hover { text-decoration-thickness: 2px; }
 h1 { font-size: clamp(2.35rem, 1.4rem + 3.1vw, 4.1rem); line-height: 1.02; letter-spacing: -0.065em; }
 h1 em { display: block; margin-top: 0.08em; font: italic 400 1.14em/1 var(--echo); letter-spacing: -0.03em; }
 .lead { max-width: 34rem; margin: 1.3rem 0 0; font-size: clamp(1.08rem, 1rem + 0.35vw, 1.25rem); line-height: 1.55; color: var(--ink-soft); }
+.facts { max-width: 34rem; margin: 0.8rem 0 0; font-weight: 600; letter-spacing: -0.015em; }
 
 .stack { position: relative; align-self: start; margin: 1.1rem 1.6rem 0 0; }
 .copy { position: absolute; inset: 0; border-radius: 4px; }
@@ -111,6 +113,13 @@ h1 em { display: block; margin-top: 0.08em; font: italic 400 1.14em/1 var(--echo
 .field label { display: block; margin-bottom: 0.35rem; font-size: 0.95rem; font-weight: 600; letter-spacing: -0.015em; }
 .field .help { margin: 0.35rem 0 0; font-size: 0.85rem; }
 .pair { display: grid; grid-template-columns: 1.35fr 1fr; gap: 0.5rem; }
+.wide { grid-column: 1 / -1; }
+.wide .pair { max-width: 24rem; }
+#pay-years { min-width: 0; margin: 0; padding: 0.9rem 1.1rem 1.1rem; border: 1px solid var(--field); border-radius: 6px; }
+#pay-years legend { padding: 0 0.4rem; margin-left: -0.4rem; font-size: 0.95rem; font-weight: 600; letter-spacing: -0.015em; }
+#pay-years .help { margin: 0; }
+.years { display: grid; grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr)); gap: 0.9rem 1rem; margin-top: 0.9rem; }
+.years > .help { grid-column: 1 / -1; }
 select, input[type="number"], input[type="email"] {
   width: 100%;
   min-height: 3rem;
@@ -164,7 +173,7 @@ details > summary { cursor: pointer; }
 .problems li { margin: 0.2em 0; }
 
 /* The wait: 24 boxes and a date stamp */
-.wait { align-self: end; max-width: 37rem; margin: 0; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0.9rem 1.2rem; align-items: center; }
+.wait { align-self: start; max-width: 37rem; margin: 0; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0.9rem 1.2rem; align-items: center; }
 .wait-cells { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); row-gap: 1.65rem; margin: 0; padding: 1.3rem 0 0; list-style: none; }
 .wait-cells li { position: relative; display: grid; place-items: center; height: 2.35rem; margin: 0 0 0 -1px; border: 1px solid var(--field); background: var(--sheet); font-size: 0.8rem; font-weight: 500; letter-spacing: -0.02em; color: var(--ink-soft); }
 .wait-cells li[data-year]::before { content: attr(data-year); position: absolute; left: 0; bottom: calc(100% + 0.2rem); font-size: 0.8rem; font-weight: 600; color: var(--ink); }
@@ -228,6 +237,8 @@ thead th { border-bottom-color: var(--ink); font-weight: 650; }
 tbody th { font-weight: 600; }
 .dates td, .money td { white-space: nowrap; }
 .dates tbody tr:hover, .money tbody tr:hover { background: var(--tint); }
+.rates { margin-top: 1.2rem; }
+.rates summary { width: fit-content; font-weight: 600; margin-bottom: 1rem; }
 .dates .mine { background: var(--done); font-weight: 650; }
 
 .faq details { border-bottom: 1px solid var(--rule); }
