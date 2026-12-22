@@ -1,18 +1,196 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>German pension refund date checker for Indian citizens</title>
-<meta name="description" content="Find the earliest day an Indian citizen who worked in Germany can apply for a refund of German pension contributions, in general terms. Free. Includes a calendar reminder.">
-<meta name="color-scheme" content="light dark">
+<script>try{var t=localStorage.getItem('creet-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<title>German pension refund calculator for Indian citizens | Creet</title>
+<meta name="description" content="Worked in Germany? Find the first day you can claim your German pension contributions back, and a rough amount. Free, no sign-up, made for Indian citizens.">
 <link rel="canonical" href="https://creet.in/pension-refund/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Creet">
+<meta property="og:url" content="https://creet.in/pension-refund/">
+<meta property="og:title" content="German pension refund calculator for Indian citizens | Creet">
+<meta property="og:description" content="Worked in Germany? Find the first day you can claim your German pension contributions back, and a rough amount. Free, no sign-up, made for Indian citizens.">
+<meta property="og:image" content="https://creet.in/pension-refund/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="German pension refund for Indian citizens: find your date and a rough amount">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
 <link rel="icon" href="/icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="styles.css">
+<link rel="preload" href="/services/assets/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css?v=567aeed006">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"German pension refund calculator for Indian citizens","url":"https://creet.in/pension-refund/","description":"Worked in Germany? Find the first day you can claim your German pension contributions back, and a rough amount. Free, no sign-up, made for Indian citizens.","applicationCategory":"FinanceApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"audience":{"@type":"Audience","audienceType":"Indian citizens who worked in Germany"},"inLanguage":"en","datePublished":"2026-11-18","dateModified":"2026-12-23","publisher":{"@type":"Organization","name":"Creet","url":"https://creet.in/","logo":"https://creet.in/icon.svg","email":"support@creet.in"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can an Indian citizen get a German pension refund?","acceptedAnswer":{"@type":"Answer","text":"Yes, in general terms, with fewer than 60 months of German contributions, a home outside the EU and the UK, and 24 full calendar months since the last contribution. You can live in India and still claim."}},{"@type":"Question","name":"Does paying into the EPF in India block the refund?","acceptedAnswer":{"@type":"Answer","text":"No. The German pension fund's working instructions for India say a refund is possible despite existing compulsory insurance in India. EPF contributions do not restart the 24-month wait either."}},{"@type":"Question","name":"Do my EPF years count towards the 60 months?","acceptedAnswer":{"@type":"Answer","text":"No. The same instructions say Indian insurance periods cannot be counted for this limit. Only German months count. Indian and German periods are added together for a German pension at retirement age, which is a different question."}},{"@type":"Question","name":"What if I have 60 months or more?","acceptedAnswer":{"@type":"Answer","text":"Then there is no refund before retirement age. You have a right to a German pension from retirement age instead, and it can be paid to you in India."}},{"@type":"Question","name":"Which form do I need, and where do I send it?","acceptedAnswer":{"@type":"Answer","text":"Form V0901, in German and English, for people who live outside Germany. For India the contact offices are Deutsche Rentenversicherung Nord, Bund and Knappschaft-Bahn-See. If you do not know which one is yours, send it to any of the three and they pass it on."}},{"@type":"Question","name":"Who in India can confirm my identity for the form?","acceptedAnswer":{"@type":"Answer","text":"Form V0901 accepts an official stamp from an authority, a notary, a bank or a hospital in the country you live in. It names German embassies and consulates only for exceptional cases."}},{"@type":"Question","name":"Can the money be paid to my Indian bank account?","acceptedAnswer":{"@type":"Answer","text":"Yes. Section 11.3 of form V0901 is for an account outside Europe. You give the bank's name and address, your account number and the bank's identification number."}},{"@type":"Question","name":"Is the refund taxed?","acceptedAnswer":{"@type":"Answer","text":"Germany does not tax it: the income tax law lists these refunds as tax-free. In India it depends on your residential status in the year you receive it. Ask a chartered accountant."}},{"@type":"Question","name":"I have an OCI card. Do these rules cover me?","acceptedAnswer":{"@type":"Answer","text":"No. An OCI card is not Indian citizenship. If you have taken another citizenship, ask the pension fund which rules apply to you."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Creet","item":"https://creet.in/"},{"@type":"ListItem","position":2,"name":"German pension refund","item":"https://creet.in/pension-refund/"}]}</script>
 <script src="/analytics.js" async></script>
 </head>
 <body>
-<div id="app" class="page"><noscript>This tool needs JavaScript to work out your date. Nothing is sent anywhere when you use it.</noscript></div>
-<script src="app.js" defer></script>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head wrap">
+<a class="mark" href="/"><img src="/icon.svg" alt="" width="34" height="34">Creet</a>
+<nav aria-label="Main">
+<a href="./">Date checker</a>
+<a class="wide-only" href="#amounts">Amounts</a>
+<a class="wide-only" href="#questions">Questions</a>
+<a href="#guides">Guides</a>
+<button class="theme-toggle" type="button" aria-label="Switch colour theme"><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.5V5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+</nav>
+</header>
+<main id="main">
+<section class="hero wrap">
+<div class="hero-text">
+<h1>German pension refund for Indian citizens. <em>When, and how much?</em></h1>
+<p class="lead">You can claim back the pension contributions taken from your German salary if you paid in for fewer than 60 months, live outside the EU and the UK, and have waited 24 full calendar months.</p>
+</div>
+<div class="stack"><span class="copy copy-3"></span><span class="copy copy-2"></span><span class="copy copy-1"></span>
+<form id="checker" class="sheet" novalidate>
+<h2>Find your date</h2>
+<div class="fields">
+<div class="field">
+<label for="first-month">First month you paid in</label>
+<div class="pair"><select id="first-month" name="first-month"><option value="">Month</option><option value="1">January</option><option value="2">February</option><option value="3">March</option><option value="4">April</option><option value="5">May</option><option value="6">June</option><option value="7">July</option><option value="8">August</option><option value="9">September</option><option value="10">October</option><option value="11">November</option><option value="12">December</option></select><select id="first-year" name="first-year" aria-label="First month you paid in, year"><option value="">Year</option><option value="2026">2026</option><option value="2025">2025</option><option value="2024">2024</option><option value="2023">2023</option><option value="2022">2022</option><option value="2021">2021</option><option value="2020">2020</option><option value="2019">2019</option><option value="2018">2018</option><option value="2017">2017</option><option value="2016">2016</option><option value="2015">2015</option><option value="2014">2014</option><option value="2013">2013</option><option value="2012">2012</option><option value="2011">2011</option><option value="2010">2010</option><option value="2009">2009</option><option value="2008">2008</option><option value="2007">2007</option><option value="2006">2006</option><option value="2005">2005</option><option value="2004">2004</option><option value="2003">2003</option><option value="2002">2002</option><option value="2001">2001</option><option value="2000">2000</option></select></div>
+</div>
+<div class="field">
+<label for="last-month">Last month you paid in</label>
+<div class="pair"><select id="last-month" name="last-month"><option value="">Month</option><option value="1">January</option><option value="2">February</option><option value="3">March</option><option value="4">April</option><option value="5">May</option><option value="6">June</option><option value="7">July</option><option value="8">August</option><option value="9">September</option><option value="10">October</option><option value="11">November</option><option value="12">December</option></select><select id="last-year" name="last-year" aria-label="Last month you paid in, year"><option value="">Year</option><option value="2026">2026</option><option value="2025">2025</option><option value="2024">2024</option><option value="2023">2023</option><option value="2022">2022</option><option value="2021">2021</option><option value="2020">2020</option><option value="2019">2019</option><option value="2018">2018</option><option value="2017">2017</option><option value="2016">2016</option><option value="2015">2015</option><option value="2014">2014</option><option value="2013">2013</option><option value="2012">2012</option><option value="2011">2011</option><option value="2010">2010</option><option value="2009">2009</option><option value="2008">2008</option><option value="2007">2007</option><option value="2006">2006</option><option value="2005">2005</option><option value="2004">2004</option><option value="2003">2003</option><option value="2002">2002</option><option value="2001">2001</option><option value="2000">2000</option></select></div>
+</div>
+<div class="field">
+<label for="total-months">Months you paid in</label>
+<input id="total-months" name="total-months" type="number" inputmode="numeric" min="1" step="1" required aria-describedby="total-months-help">
+<p class="help" id="total-months-help">Filled in from your two dates. Lower it if you had gaps.</p>
+</div>
+<div class="field">
+<label for="salary">Yearly gross salary</label>
+<select id="salary" name="salary" aria-describedby="salary-help"><option value="">Skip the amount</option><option value="under-30k">Under €30,000</option><option value="30k-45k">€30,000 to €45,000</option><option value="45k-60k">€45,000 to €60,000</option><option value="60k-80k">€60,000 to €80,000</option><option value="80k-100k">€80,000 to €100,000</option><option value="over-100k">Over €100,000</option></select>
+<p class="help" id="salary-help">Only for the rough amount.</p>
+</div>
+<div class="field">
+<label for="citizenship">Your citizenship</label>
+<select id="citizenship" name="citizenship" aria-describedby="citizenship-help"><option value="IN" selected>Indian citizen</option><option value="OTHER">Another citizenship</option></select>
+<p class="help" id="citizenship-help">An OCI card is not Indian citizenship.</p>
+</div>
+<div class="field">
+<label for="residence">Where you live now</label>
+<select id="residence" name="residence"><option value="IN" selected>India</option><option value="OUTSIDE_EU_UK">Outside India, the EU and the UK</option><option value="EU">An EU country</option><option value="UK">The United Kingdom</option></select>
+</div>
+</div>
+<details class="counts"><summary>Which months count?</summary><ul><li>Your last payslip or your insurance record (Versicherungsverlauf) shows your last month. If in doubt, use the record.</li><li>Agency guides say a part month counts as a full month. Months on unemployment benefit (ALG I) can count too.</li><li>Leave out months on a scholarship without an employment contract, and months when your employer in India posted you to Germany under a certificate of coverage.</li></ul></details>
+<div id="problems" role="alert"></div>
+<button type="submit" class="button">Show my date</button>
+<p class="help">General information, not legal or tax advice. Nothing you enter here leaves your device unless you choose the email reminder later.</p>
+<noscript><p class="problems">The date checker needs JavaScript. Without it, look up your last contribution month in the table below.</p></noscript>
+</form>
+</div>
+<figure class="wait" id="wait">
+<ol class="wait-cells" aria-label="The 24 calendar months of the wait, one box each"><li data-year="2025">Apr</li><li>May</li><li>Jun</li><li>Jul</li><li>Aug</li><li>Sep</li><li>Oct</li><li>Nov</li><li>Dec</li><li data-year="2026">Jan</li><li>Feb</li><li>Mar</li><li>Apr</li><li>May</li><li>Jun</li><li>Jul</li><li>Aug</li><li>Sep</li><li>Oct</li><li>Nov</li><li>Dec</li><li data-year="2027">Jan</li><li>Feb</li><li>Mar</li></ol>
+<p class="stamp"><small>Apply from</small>1 April 2027</p>
+<figcaption>Example: last contribution in March 2025, first day to apply 1 April 2027.</figcaption>
+</figure>
+</section>
+
+<section id="result" class="wrap" aria-live="polite"></section>
+
+<section class="block wrap" id="rules">
+<h2>Three rules decide it</h2>
+<p class="intro">For an Indian citizen before German retirement age, all three must hold on the day you apply.</p>
+<dl class="conditions">
+<div><dt>Fewer than 60 months of German contributions</dt><dd>From 60 months there is no refund. You have earned a German pension instead, paid at retirement age, in India too. EPF years do not count towards the 60. <a href="https://rvrecht.deutsche-rentenversicherung.de/SharedDocs/rvRecht/02_GRA_EU_SVA/04_Laender/Indien/gra_indien_15_byes.html" rel="noopener" target="_blank">Pension fund, working instructions for India (in German)</a></dd></div>
+<div><dt>You live outside the EU and the UK</dt><dd>India is fine. So are the UAE, the USA, Singapore or Switzerland. The pension fund's papers name only the EU; several guides treat the UK the same way. <a href="https://rvrecht.deutsche-rentenversicherung.de/SharedDocs/rvRecht/02_GRA_EU_SVA/04_Laender/Indien/gra_indien_15_byes.html" rel="noopener" target="_blank">Pension fund, working instructions for India (in German)</a></dd></div>
+<div><dt>24 full calendar months have passed</dt><dd>Count from your last contribution month, not from your flight home. You can apply on the first day of the 25th month. <a href="https://www.gesetze-im-internet.de/sgb_6/__210.html" rel="noopener" target="_blank">§ 210 (2) SGB VI</a></dd></div>
+</dl>
+</section>
+
+<section class="block wrap" id="amounts">
+<h2>What you could get back</h2>
+<p class="intro">You get back your own share: 9.3% of your gross salary since 2018, up to a yearly limit. Your employer's half stays in Germany, and no interest is added.</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Rough refund for one to four full years of work in Germany, ending in December 2025"><table class="money">
+<caption>Rough refund for one to four full years of work in Germany, ending in December 2025</caption>
+<thead><tr><th scope="col">Gross salary a year</th><th scope="col">1 year</th><th scope="col">2 years</th><th scope="col">3 years</th><th scope="col">4 years</th></tr></thead>
+<tbody>
+<tr><th scope="row">€40,000</th><td>€3,720</td><td>€7,440</td><td>€11,160</td><td>€14,880</td></tr>
+<tr><th scope="row">€50,000</th><td>€4,650</td><td>€9,300</td><td>€13,950</td><td>€18,600</td></tr>
+<tr><th scope="row">€60,000</th><td>€5,580</td><td>€11,160</td><td>€16,740</td><td>€22,320</td></tr>
+<tr><th scope="row">€75,000</th><td>€6,980</td><td>€13,950</td><td>€20,930</td><td>€27,900</td></tr>
+<tr><th scope="row">€90,000</th><td>€8,370</td><td>€16,740</td><td>€24,890</td><td>€32,750</td></tr>
+<tr><th scope="row">€110,000</th><td>€8,980</td><td>€17,410</td><td>€25,560</td><td>€33,420</td></tr>
+</tbody>
+</table></div>
+<p class="note">Worked out with each year's own rate and western German salary limit. Pay above the limit is not counted; it was €96,600 in 2025. The pension fund works out the real amount from your record.</p>
+</section>
+
+<section class="block wrap" id="dates">
+<h2>Look up your date</h2>
+<p class="intro">Find the last month you paid German pension contributions. The table shows the first day you can apply.</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="First day to apply for a German pension refund, by last contribution month"><table class="dates">
+<caption>First day to apply for a German pension refund, by last contribution month</caption>
+<thead><tr><th scope="col">Last month paid in</th><th scope="col">2024</th><th scope="col">2025</th><th scope="col">2026</th></tr></thead>
+<tbody>
+<tr><th scope="row">January</th><td>1&nbsp;February 2026</td><td>1&nbsp;February 2027</td><td>1&nbsp;February 2028</td></tr>
+<tr><th scope="row">February</th><td>1&nbsp;March 2026</td><td>1&nbsp;March 2027</td><td>1&nbsp;March 2028</td></tr>
+<tr><th scope="row">March</th><td>1&nbsp;April 2026</td><td>1&nbsp;April 2027</td><td>1&nbsp;April 2028</td></tr>
+<tr><th scope="row">April</th><td>1&nbsp;May 2026</td><td>1&nbsp;May 2027</td><td>1&nbsp;May 2028</td></tr>
+<tr><th scope="row">May</th><td>1&nbsp;June 2026</td><td>1&nbsp;June 2027</td><td>1&nbsp;June 2028</td></tr>
+<tr><th scope="row">June</th><td>1&nbsp;July 2026</td><td>1&nbsp;July 2027</td><td>1&nbsp;July 2028</td></tr>
+<tr><th scope="row">July</th><td>1&nbsp;August 2026</td><td>1&nbsp;August 2027</td><td>1&nbsp;August 2028</td></tr>
+<tr><th scope="row">August</th><td>1&nbsp;September 2026</td><td>1&nbsp;September 2027</td><td>1&nbsp;September 2028</td></tr>
+<tr><th scope="row">September</th><td>1&nbsp;October 2026</td><td>1&nbsp;October 2027</td><td>1&nbsp;October 2028</td></tr>
+<tr><th scope="row">October</th><td>1&nbsp;November 2026</td><td>1&nbsp;November 2027</td><td>1&nbsp;November 2028</td></tr>
+<tr><th scope="row">November</th><td>1&nbsp;December 2026</td><td>1&nbsp;December 2027</td><td>1&nbsp;December 2028</td></tr>
+<tr><th scope="row">December</th><td>1&nbsp;January 2027</td><td>1&nbsp;January 2028</td><td>1&nbsp;January 2029</td></tr>
+</tbody>
+</table></div>
+<p class="note">The wait starts again if you later pay compulsory pension contributions in an EU country, the UK, Türkiye or the western Balkans.</p>
+</section>
+
+<section class="block wrap" id="questions">
+<h2>Questions people ask</h2>
+<div class="faq">
+<details><summary><h3>Can an Indian citizen get a German pension refund?</h3></summary><p>Yes, in general terms, with fewer than 60 months of German contributions, a home outside the EU and the UK, and 24 full calendar months since the last contribution. You can live in India and still claim.</p></details>
+<details><summary><h3>Does paying into the EPF in India block the refund?</h3></summary><p>No. The German pension fund's working instructions for India say a refund is possible despite existing compulsory insurance in India. EPF contributions do not restart the 24-month wait either.</p><p class="source"><a href="https://rvrecht.deutsche-rentenversicherung.de/SharedDocs/rvRecht/02_GRA_EU_SVA/04_Laender/Indien/gra_indien_15_byes.html" rel="noopener" target="_blank">Pension fund, working instructions for India (in German)</a></p></details>
+<details><summary><h3>Do my EPF years count towards the 60 months?</h3></summary><p>No. The same instructions say Indian insurance periods cannot be counted for this limit. Only German months count. Indian and German periods are added together for a German pension at retirement age, which is a different question.</p><p class="source"><a href="https://rvrecht.deutsche-rentenversicherung.de/SharedDocs/rvRecht/02_GRA_EU_SVA/04_Laender/Indien/gra_indien_15_byes.html" rel="noopener" target="_blank">Pension fund, working instructions for India (in German)</a></p></details>
+<details><summary><h3>What if I have 60 months or more?</h3></summary><p>Then there is no refund before retirement age. You have a right to a German pension from retirement age instead, and it can be paid to you in India.</p><p class="source"><a href="https://www.deutsche-rentenversicherung.de/SharedDocs/Downloads/DE/Broschueren/international/weitere_abkommen_fremdsprachig/arbeiten_deutschland_indien_englische%20_fassung.pdf?__blob=publicationFile" rel="noopener" target="_blank">Pension fund, brochure for India</a></p></details>
+<details><summary><h3>Which form do I need, and where do I send it?</h3></summary><p>Form V0901, in German and English, for people who live outside Germany. For India the contact offices are Deutsche Rentenversicherung Nord, Bund and Knappschaft-Bahn-See. If you do not know which one is yours, send it to any of the three and they pass it on.</p><p class="source"><a href="https://www.deutsche-rentenversicherung.de/DRV/DE/Rente/Ausland/Ansprechpartner-und-Verbindungsstellen/Indien/Indien.html" rel="noopener" target="_blank">Pension fund, contacts for India (in German)</a></p></details>
+<details><summary><h3>Who in India can confirm my identity for the form?</h3></summary><p>Form V0901 accepts an official stamp from an authority, a notary, a bank or a hospital in the country you live in. It names German embassies and consulates only for exceptional cases.</p><p class="source"><a href="https://www.deutsche-rentenversicherung.de/SharedDocs/Formulare/DE/_pdf/V0901_englisch.html" rel="noopener" target="_blank">Form V0901, section 12</a></p></details>
+<details><summary><h3>Can the money be paid to my Indian bank account?</h3></summary><p>Yes. Section 11.3 of form V0901 is for an account outside Europe. You give the bank's name and address, your account number and the bank's identification number.</p><p class="source"><a href="https://www.deutsche-rentenversicherung.de/SharedDocs/Formulare/DE/_pdf/V0901_englisch.html" rel="noopener" target="_blank">Form V0901, section 11.3</a></p></details>
+<details><summary><h3>Is the refund taxed?</h3></summary><p>Germany does not tax it: the income tax law lists these refunds as tax-free. In India it depends on your residential status in the year you receive it. Ask a chartered accountant.</p><p class="source"><a href="https://www.gesetze-im-internet.de/estg/__3.html" rel="noopener" target="_blank">§ 3 no. 3 b EStG (in German)</a></p></details>
+<details><summary><h3>I have an OCI card. Do these rules cover me?</h3></summary><p>No. An OCI card is not Indian citizenship. If you have taken another citizenship, ask the pension fund which rules apply to you.</p><p class="source"><a href="https://www.mea.gov.in/overseas-citizenship-of-india-scheme.htm" rel="noopener" target="_blank">Ministry of External Affairs, OCI scheme</a></p></details>
+</div>
+</section>
+
+<section class="block wrap" id="guides">
+<h2>Guides</h2>
+<ul class="guide-list"><li><a href="pension-refund-germany-india/">Pension refund from Germany for Indian citizens</a><p>Who qualifies, which documents to send, which pension office handles India, and how long it takes.</p></li>
+<li><a href="when-can-i-claim-german-pension-refund/">When can I claim? The 24-month wait explained</a><p>How to count the months, what restarts the clock, and what happens if you apply early.</p></li>
+<li><a href="form-v0901-from-india/">How to fill in form V0901 from India</a><p>What goes in each section, which ones you can skip, and who in India can stamp it.</p></li>
+<li><a href="german-pension-refund-tax-india/">Is a German pension refund taxable in India?</a><p>Germany does not tax it. In India it depends on your residential status that year.</p></li></ul>
+</section>
+
+<section class="block wrap" id="sources">
+<h2>Where the rules come from</h2>
+<p class="intro">Every rule the tool uses, with its source. Last checked on 23 December 2026.</p>
+<p class="note"><strong>General information only.</strong> This is not legal or tax advice and it is not a decision about your case. The German pension insurance (Deutsche Rentenversicherung) decides every application. The tool uses the rules in the pension fund's brochure &quot;Working in Germany and in India&quot; (2nd edition, 5/2023) and in the law (§ 210 SGB VI).</p>
+<details class="sources"><summary>10 rules and their sources</summary>
+<ol>
+<li>A refund is paid only after 24 full calendar months have passed since the last month of compulsory insurance, and only if compulsory insurance has not started again. <a href="https://www.gesetze-im-internet.de/sgb_6/__210.html" rel="noopener" target="_blank">§ 210 (2) SGB VI</a></li>
+<li>A refund needs &quot;no possibility to be insured ... on a voluntary basis&quot;. An Indian citizen living in India or any other country outside the EU may pay voluntary contributions after 60 months. One living in the EU may after a single contribution. That is why 60 or more months, or living in the EU, rules out a refund. <a href="https://www.deutsche-rentenversicherung.de/SharedDocs/Downloads/DE/Broschueren/international/weitere_abkommen_fremdsprachig/arbeiten_deutschland_indien_englische%20_fassung.pdf?__blob=publicationFile" rel="noopener" target="_blank">Brochure &quot;Working in Germany and in India&quot;, PDF pages 9 and 11</a></li>
+<li>Employees get back only the part of their compulsory contributions that they paid themselves. The pension insurance rate is 18.6% since 2018, so the employee share is 9.3%. The monthly ceiling from 1 January 2026 is €8,450. Earlier years: rates 19.9% (2007 to 2011), 19.6% (2012), 18.9% (2013 to 2014), 18.7% (2015 to 2017), and lower ceilings each year. <a href="https://www.deutsche-rentenversicherung.de/DRV/DE/Experten/Zahlen-und-Fakten/Werte-der-Rentenversicherung/werte-der-rentenversicherung_node" rel="noopener" target="_blank">Brochure, PDF page 12, and Deutsche Rentenversicherung &quot;Werte der Rentenversicherung&quot;</a></li>
+<li>Contribution ceilings (western Germany) and rates for each year since 2007. <a href="https://de.wikipedia.org/wiki/Beitragsbemessungsgrenze" rel="noopener" target="_blank">Wikipedia (German): &quot;Beitragsbemessungsgrenze&quot; and &quot;Beitragssatz&quot;</a></li>
+<li>Compulsory insurance in India does not block a refund, and Indian periods do not count towards the 60 months. Compulsory insurance in an EU country, Türkiye or the western Balkans does count for the wait. <a href="https://rvrecht.deutsche-rentenversicherung.de/SharedDocs/rvRecht/02_GRA_EU_SVA/04_Laender/Indien/gra_indien_15_byes.html" rel="noopener" target="_blank">Deutsche Rentenversicherung, working instructions on refunds for India (in German, as of 1 March 2017, online on 23 December 2026)</a></li>
+<li>The wait counts from the last compulsory contribution in Germany, the EU, the UK, Türkiye, Bosnia and Herzegovina, Kosovo, Montenegro, North Macedonia or Serbia. For the UK, and for NPS contributions, this is a refund agency's statement, not the pension fund's. <a href="https://www.germanypensionrefund.com/india" rel="noopener" target="_blank">Germany Pension Refund (ATLAES GmbH), India page</a></li>
+<li>The refund ends the insurance relationship. Rights from the earlier months lapse. <a href="https://www.gesetze-im-internet.de/sgb_6/__210.html" rel="noopener" target="_blank">§ 210 (6) SGB VI</a></li>
+<li>The refund rules here are for people with Indian citizenship. An Overseas Citizen of India (OCI) card is not Indian citizenship. <a href="https://www.mea.gov.in/overseas-citizenship-of-india-scheme.htm" rel="noopener" target="_blank">Ministry of External Affairs, OCI scheme</a></li>
+<li>Compulsory pension insurance covers people who are employed for pay. A scholarship without an employment contract brings no contribution months. <a href="https://www.gesetze-im-internet.de/sgb_6/__1.html" rel="noopener" target="_blank">§ 1 SGB VI</a></li>
+<li>An employee whose employer in India posts them to Germany for a limited time, up to four years, stays insured in India. Those months are not German contribution months. <a href="https://www.deutsche-rentenversicherung.de/SharedDocs/Downloads/DE/Broschueren/international/weitere_abkommen_fremdsprachig/arbeiten_deutschland_indien_englische%20_fassung.pdf?__blob=publicationFile" rel="noopener" target="_blank">Brochure &quot;Working in Germany and in India&quot;, PDF page 6</a></li>
+</ol></details>
+</section>
+</main>
+<footer class="site-foot wrap">
+<p>A free tool by Creet. Creet is not part of, or connected to, the Deutsche Rentenversicherung or any German authority. General information only. Not legal or tax advice.</p>
+<p><a href="https://creet.in/">creet.in</a> <a href="https://creet.in/privacy.html">Privacy</a> <span>Questions: support@creet.in</span></p>
+</footer>
+<script src="/theme.js" defer></script>
+<script src="app.js?v=567aeed006" defer></script>
 </body>
 </html>
